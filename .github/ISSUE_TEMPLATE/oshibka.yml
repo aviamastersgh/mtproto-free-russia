@@ -1,0 +1,31 @@
+name: Ошибка или неработающая ссылка
+description: Что-то не открывается, устарело или написано неверно
+title: "[Ошибка] "
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Где ошибка
+      description: Ссылка на страницу или название раздела
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Что не так
+      placeholder: Что вы делали, что ожидали и что получилось
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Устройство
+      options: [Не важно, Windows, macOS, Linux, Android, iPhone или iPad]
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: В тексте и на снимках нет ключей, паролей и личных данных
+          required: true

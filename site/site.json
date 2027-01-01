@@ -1,0 +1,41 @@
+{
+ "code": "mt",
+ "brand": "Прокси для Telegram",
+ "accent": "#1a73b8",
+ "accent_dark": "#7cc0f5",
+ "menu": [
+  [
+   "Подключить",
+   "#proxies"
+  ],
+  [
+   "Инструкции",
+   "#guides"
+  ],
+  [
+   "Не работает",
+   "ne-rabotaet/"
+  ],
+  [
+   "Вопросы",
+   "#faq"
+  ]
+ ],
+ "groups": [
+  "Подключение",
+  "Если не работает",
+  "Полезно знать"
+ ],
+ "vpn": {
+  "title": "Прокси открывает только Telegram. Нужны и другие сайты?",
+  "text": "VPN работает для всех приложений сразу. Носок VPN: до 10 устройств, трафик без ограничений, отдельный режим для YouTube.",
+  "button": "Подобрать VPN"
+ },
+ "footer": "Серверы из списка принадлежат сторонним людям. Мы их собираем и проверяем, но не управляем ими.",
+ "repo": "mtproto-free-russia",
+ "goatcounter": "free-vpn-configs-for-russia",
+ "indexnow": "d92d946c99e99542e4ed87b59ad78ca5",
+ "verify": {
+  "google-site-verification": "BcbeMKVr0sIPWPD_ejDaDw7U6Yxz70i7dJWB1UbzQeY"
+ }
+}
