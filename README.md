@@ -26,7 +26,8 @@
 <img src="https://img.shields.io/badge/Обновлено-2027_01_01_19%3A00_UTC-f97316?style=for-the-badge&logo=clockify&logoColor=white" alt="Updated"/>
 <!-- STATS_END -->
 
-<a href="https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA"><img src="https://img.shields.io/badge/Telegram-@NosokVpnBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram VPN бот"/></a>
+<h3><a href="https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA">🚀 ПОЛУЧИТЬ СТАБИЛЬНЫЙ VPN</a></h3>
+
 <a href="https://github.com/aviamastersgh/mtproto-free-russia"><img src="https://img.shields.io/github/stars/aviamastersgh/mtproto-free-russia?style=for-the-badge&color=yellow" alt="Stars"/></a>
 
 <br/><br/>
@@ -187,9 +188,7 @@ https://raw.githack.com/aviamastersgh/mtproto-free-russia/main/verified_proxies.
 
 <div align="center">
 
-### 🤖 [@NosokVPNBot](https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA)
-
-<a href="https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA"><img src="https://img.shields.io/badge/Получить_стабильный_VPN-@NosokVpnBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Стабильный VPN Telegram бот"/></a>
+<h3><a href="https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA">🚀 ПОЛУЧИТЬ СТАБИЛЬНЫЙ VPN</a></h3>
 
 *Личный ключ · Выделенный сервер · Стабильное соединение*
 
