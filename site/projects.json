@@ -19,6 +19,24 @@
    "words": "happ|хапп"
   },
   {
+   "repo": "amnezia-vpn-russia",
+   "code": "amz",
+   "name": "AmneziaVPN: скачать и подключить",
+   "what": "Официальные файлы, проверенные ключи каждые 3 часа, свой сервер и расшифровка кодов ошибок",
+   "site": "https://aviamastersgh.github.io/amnezia-vpn-russia/",
+   "github": "https://github.com/aviamastersgh/amnezia-vpn-russia",
+   "words": "amnezia|амнези"
+  },
+  {
+   "repo": "zapret-russia",
+   "code": "zapret",
+   "name": "Zapret: установка и ошибки",
+   "what": "Discord и YouTube без VPN на компьютере: выбор стратегии, обновление, удаление, что делать, если не работает",
+   "site": "https://aviamastersgh.github.io/zapret-russia/",
+   "github": "https://github.com/aviamastersgh/zapret-russia",
+   "words": "zapret|запрет"
+  },
+  {
    "repo": "vpn-tv-router-russia",
    "code": "tv",
    "name": "VPN на телевизоре и роутере",

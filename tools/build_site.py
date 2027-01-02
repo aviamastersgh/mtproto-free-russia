@@ -72,7 +72,9 @@ def md(text, up=""):
     """Markdown of the repository -> HTML of the site: links between files become links between pages."""
     text = re.sub(r"(?m)^<p><a href=\"\.\./README\.md\">.*$|^<sub>Ссылка на VPN партнёрская.*$", "", text)
     text = re.sub(r"\]\((?:docs/)?([\w-]+)\.md(#[^)]*)?\)", lambda m: f"]({up}{m[1]}/{m[2] or ''})" if any(d.file.stem == m[1] for d in DOCS) else m[0], text)
-    text = re.sub(r"\]\(\.\./README\.md(#[^)]*)?\)", f"]({up or './'})", text)
+    text = re.sub(r"https://github\.com/aviamastersgh/(vpn-tv-router-russia|happ-vpn-russia|amnezia-vpn-russia|zapret-russia|n8n-russia|free-proxy-russia|mtproto-free-russia)/blob/main/docs/([\w-]+)\.md", rf"{HOST}\1/\2/", text)
+    text = re.sub(r"https://github\.com/aviamastersgh/vpn-free-russia/blob/main/docs/ru/([\w-]+)\.md", rf"{HOST}vpn-free-russia/guides/ru/\1/", text)
+    text = re.sub(r"\]\(\.\./README\.md(#[^)]*)?\)", lambda m: f"]({up + CFG.get('anchors', {}).get(m[1], '') or './'})", text)
     out = markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists", "toc", "md_in_html"], extension_configs={"toc": {"slugify": lambda v, s: slug(v)}})
     out = re.sub(r"vpn-free-russia/go/[a-z]+-(?:doc|readme)/", f"vpn-free-russia/go/{CFG['code']}-site/", out)
     out = re.sub(r"<pre>", '<div class="code"><button type="button" class="copy">Скопировать</button><pre tabindex="0">', out).replace("</pre>", "</pre></div>")
@@ -199,6 +201,8 @@ def main():
     shutil.copytree(ROOT / "site" / "fonts", OUT / "fonts")
     shutil.copy(ROOT / "assets" / "logo" / "mark.svg", OUT)
     shutil.copy(ROOT / "assets" / "og.png", OUT)
+    if (ROOT / "assets" / "schemes").exists():
+        shutil.copytree(ROOT / "assets" / "schemes", OUT / "assets" / "schemes")
     (OUT / ".nojekyll").touch()
     kit = sys.modules[__name__]
     h = home.home(kit)
