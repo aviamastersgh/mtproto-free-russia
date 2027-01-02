@@ -20,8 +20,8 @@
 
 <!-- STATS_START -->
 <a href="https://raw.githubusercontent.com/aviamastersgh/mtproto-free-russia/main/all_proxies.txt"><img src="https://img.shields.io/badge/Все_прокси-417-4C8BF5?style=for-the-badge&logo=server&logoColor=white" alt="All proxies"/></a>
-<a href="https://raw.githubusercontent.com/aviamastersgh/mtproto-free-russia/main/verified_proxies.txt"><img src="https://img.shields.io/badge/Проверенные-376-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verified proxies"/></a>
-<img src="https://img.shields.io/badge/Обновлено-2027_01_02_11%3A00_UTC-f97316?style=for-the-badge&logo=clockify&logoColor=white" alt="Updated"/>
+<a href="https://raw.githubusercontent.com/aviamastersgh/mtproto-free-russia/main/verified_proxies.txt"><img src="https://img.shields.io/badge/Проверенные-380-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Verified proxies"/></a>
+<img src="https://img.shields.io/badge/Обновлено-2027_01_02_13%3A00_UTC-f97316?style=for-the-badge&logo=clockify&logoColor=white" alt="Updated"/>
 <!-- STATS_END -->
 
 <h3><a href="https://aviamastersgh.github.io/mtproto-free-russia/#proxies">⚡ ПОДКЛЮЧИТЬ ПРОКСИ</a></h3>
