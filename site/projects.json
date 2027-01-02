@@ -10,6 +10,15 @@
    "words": ""
   },
   {
+   "repo": "happ-vpn-russia",
+   "code": "happ",
+   "name": "Happ: скачать и настроить",
+   "what": "Официальные файлы без Google Play, бесплатная подписка, ключи и разбор ошибок",
+   "site": "https://aviamastersgh.github.io/happ-vpn-russia/",
+   "github": "https://github.com/aviamastersgh/happ-vpn-russia",
+   "words": "happ|хапп"
+  },
+  {
    "repo": "vpn-tv-router-russia",
    "code": "tv",
    "name": "VPN на телевизоре и роутере",
