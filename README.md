@@ -58,6 +58,11 @@
 https://raw.githubusercontent.com/aviamastersgh/mtproto-free-russia/main/verified_proxies.txt
 ```
 
+> [!TIP]
+> **Кроме Telegram, не открываются YouTube и сайты?** Возьмите [стабильный VPN](https://aviamastersgh.github.io/vpn-free-russia/go/mt-mid/): серверы не нужно искать и менять, подключение через бота в Telegram.
+>
+> Страница пригодилась? [Поставьте ⭐](https://github.com/aviamastersgh/mtproto-free-russia), чтобы не искать её заново.
+
 ---
 
 ## 📱 Инструкции по устройствам
@@ -98,6 +103,7 @@ curl -sL https://raw.githubusercontent.com/aviamastersgh/mtproto-free-russia/mai
 | «Подключение…» без конца | Скопировать ссылку целиком, вместе с `secret` |
 | Работает по Wi-Fi, не работает с мобильного | Взять ключ, который начинается с `ee`, и порт 443 |
 | Не грузятся фото | Выбрать сервер с меньшим временем ответа |
+| Telegram работает, остальное нет | Прокси тут не поможет, нужен [стабильный VPN](https://aviamastersgh.github.io/vpn-free-russia/go/mt-fix/) |
 
 [Все шесть проверок по порядку](docs/ne-rabotaet.md) · [Что значат dd и ee в ключе](docs/klyuch.md)
 
