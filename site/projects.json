@@ -10,6 +10,15 @@
    "words": ""
   },
   {
+   "repo": "vpn-tv-router-russia",
+   "code": "tv",
+   "name": "VPN на телевизоре и роутере",
+   "what": "Инструкции по маркам: Samsung, LG, Android TV, Keenetic, OpenWrt и другие. Свежие версии программ",
+   "site": "https://aviamastersgh.github.io/vpn-tv-router-russia/",
+   "github": "https://github.com/aviamastersgh/vpn-tv-router-russia",
+   "words": "телевизор|android tv|приставк|роутер|keenetic|openwrt|samsung|smart tv"
+  },
+  {
    "repo": "mtproto-free-russia",
    "code": "mt",
    "name": "Прокси для Telegram",
